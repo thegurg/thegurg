@@ -38,6 +38,5 @@ I'm a student in the field of cybersecurity, I'm studying everything that is pos
 [![Icons](https://readme-icons.com/api/icons?i=bspwm%2Chyprland%2Cniri%2Cdwm%2Csway%2Ci3)](https://readme-icons.com)
 
 # Stats
-![GitHub Stats Card](https://ghstats.dev/api/card?username=thegurg&theme=ayu&border_radius=0&size=compact)
-![Top Languages](https://ghstats.dev/api/langs?username=thegurg&theme=ayu&layout=donut)
-
+![thegurg's Streak](https://github-readme-streak-stats.herokuapp.com/?user=thegurg&theme=calm&hide_border=true)
+![thegurg's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thegurg&theme=calm&show_icons=true&hide_border=true&layout=compact)
