@@ -39,4 +39,4 @@ I'm a student in the field of cybersecurity, I'm studying everything that is pos
 
 # Stats
 ![thegurg's Streak](https://github-readme-streak-stats.herokuapp.com/?user=thegurg&theme=calm&hide_border=true)
-![thegurg's Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=thegurg&theme=calm&show_icons=true&hide_border=true&layout=compact)
+![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs?username=thegurg&layout=compact)
