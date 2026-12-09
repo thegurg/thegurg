@@ -1,42 +1,78 @@
-# Hi i am Gurg
+<div align="center">
 
-I'm a student in the field of cybersecurity, I'm studying everything that is possible for example, cloud, reverse engineering, cross-platform development, frontend, I participate in ctf, the main thing is not to stop in becoming the best version of myself
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=B8BB26&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Gurg+%F0%9F%90%9A;Cybersecurity+student+%C2%B7+DevSecOps;CTF+player+%C2%B7+Rust+%C2%B7+Go+%C2%B7+Zig" alt="Typing SVG" />
 
------------
+**DevSecOps**
 
+[![Profile views](https://komarev.com/ghpvc/?username=thegurg&color=b8bb26&style=flat&label=profile+views)](https://github.com/thegurg)
 
-<img width="1920" height="1080" alt="10  One Dark" src="https://github.com/user-attachments/assets/e38bbc1a-498d-4665-846b-b1b99e00b156" />
+</div>
 
+I'm a student in the field of cybersecurity. I study everything I can get my hands on: cloud, reverse engineering, cross-platform development, frontend. I play CTFs. The main thing is not to stop on the way to becoming the best version of myself.
 
-<h3 align="center">DevSecOps</h3>
+<img width="1920" height="1080" alt="10 One Dark" src="https://github.com/user-attachments/assets/e38bbc1a-498d-4665-846b-b1b99e00b156" />
 
-----------
+---
 
+## For stalkers
 
-## For Stalkers:
-[![Icons](https://readme-icons.com/api/icons?i=instagram%2Ctelegram%2Cgithub%2Ccodeberg)](https://readme-icons.com)
+[![Icons](https://readme-icons.com/api/icons?i=instagram%2Ctelegram%2Cgithub%2Ccodeberg)](https://github.com/thegurg)
 
+---
 
-# Skills:
+## Skills
 
-## Programing Language
-[![Icons](https://readme-icons.com/api/icons?i=rust%2Cflutter%2Cdart%2Cgo%2Czig%2Clua%2Cgnubash%2Cnixos)](https://readme-icons.com)
+### Programming languages
 
-## Tools
-[![Icons](https://readme-icons.com/api/icons?i=neovim%2Cvim%2Carduino%2Cvscodium%2Cgit%2Cobsidian%2Cqt%2Cgtk)](https://readme-icons.com)
+[![Languages](https://skillicons.dev/icons?i=rust,go,zig,dart,flutter,lua,bash,nix,python)](https://skillicons.dev)
 
-## Devops
-[![Icons](https://readme-icons.com/api/icons?i=docker%2Cterraform%2Ckubernetes%2Csupabase%2Cpocketbase%2Cmysql%2Ccoolify%2Cgit)](https://readme-icons.com)
+### Tools
 
-## Operation Systems/Distor
-[![Icons](https://readme-icons.com/api/icons?i=archlinux%2Cnixos%2Cgentoo%2Cdebian%2Cfreebsd%2Copenbsd)](https://readme-icons.com)
+[![Tools](https://skillicons.dev/icons?i=neovim,vim,arduino,vscodium,git,obsidian,qt,gtk)](https://skillicons.dev)
 
-## CyberSecurity
-[![Icons](https://readme-icons.com/api/icons?i=burpsuite%2Cwireshark%2Cwireguard%2Chackthebox%2Ctryhackme%2Cqemu%2Cowasp%2Cvirustotal%2Crootme)](https://readme-icons.com)
+### DevOps
 
-## Window Manager
-[![Icons](https://readme-icons.com/api/icons?i=bspwm%2Chyprland%2Cniri%2Cdwm%2Csway%2Ci3)](https://readme-icons.com)
+[![DevOps](https://skillicons.dev/icons?i=docker,terraform,kubernetes,supabase,pocketbase,mysql)](https://skillicons.dev)
 
-# Stats
-![thegurg's Streak](https://github-readme-streak-stats.herokuapp.com/?user=thegurg&theme=calm&hide_border=true)
-![Top Langs](https://github-readme-stats-fast.vercel.app/api/top-langs?username=thegurg&layout=compact)
+### Operating systems
+
+[![OS](https://readme-icons.com/api/icons?i=archlinux%2Cnixos%2Cgentoo%2Cdebian%2Cfreebsd%2Copenbsd)](https://readme-icons.com)
+
+### Cybersecurity
+
+[![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
+[![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
+[![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)](https://www.wireguard.com/)
+[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://www.hackthebox.com/)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
+[![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white)](https://www.qemu.org/)
+[![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
+[![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/)
+
+### Window managers
+
+[![WM](https://readme-icons.com/api/icons?i=bspwm%2Chyprland%2Cniri%2Cdwm%2Csway%2Ci3)](https://readme-icons.com)
+
+---
+
+## Stats
+
+<div align="center">
+
+| ![Stats](https://github-readme-stats-fast.vercel.app/api?username=thegurg&theme=gruvbox&hide_border=true&show_icons=true&rank_icon=github&include_all_commits=true) | ![Streak](https://streak-stats.demolab.com?user=thegurg&theme=gruvbox&hide_border=true) |
+| :---: | :---: |
+| ![Top languages](https://github-readme-stats-fast.vercel.app/api/top-langs?username=thegurg&theme=gruvbox&hide_border=true&layout=compact&langs_count=8) | ![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=thegurg&theme=gruvbox) |
+
+</div>
+
+---
+
+## Featured
+
+<div align="center">
+
+| [![imi-core](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=imi-core&theme=gruvbox&hide_border=true)](https://github.com/thegurg/imi-core) | [![zig-linux-kernel](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=zig-linux-kernel&theme=gruvbox&hide_border=true)](https://github.com/thegurg/zig-linux-kernel) |
+| :---: | :---: |
+| [![findarat](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=findarat&theme=gruvbox&hide_border=true)](https://github.com/thegurg/findarat) | [![UNIT-EVA01-shell](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=UNIT-EVA01-shell&theme=gruvbox&hide_border=true)](https://github.com/thegurg/UNIT-EVA01-shell) |
+
+</div>
