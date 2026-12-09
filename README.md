@@ -43,8 +43,6 @@ I'm a student in the field of cybersecurity. I study everything I can get my han
 [![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)](https://portswigger.net/burp)
 [![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)](https://www.wireshark.org/)
 [![WireGuard](https://img.shields.io/badge/WireGuard-88171A?style=for-the-badge&logo=wireguard&logoColor=white)](https://www.wireguard.com/)
-[![Hack The Box](https://img.shields.io/badge/Hack_The_Box-9FEF00?style=for-the-badge&logo=hackthebox&logoColor=black)](https://www.hackthebox.com/)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/)
 [![QEMU](https://img.shields.io/badge/QEMU-FF6600?style=for-the-badge&logo=qemu&logoColor=white)](https://www.qemu.org/)
 [![OWASP](https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white)](https://owasp.org/)
 [![VirusTotal](https://img.shields.io/badge/VirusTotal-394EFF?style=for-the-badge&logo=virustotal&logoColor=white)](https://www.virustotal.com/)
@@ -52,6 +50,26 @@ I'm a student in the field of cybersecurity. I study everything I can get my han
 ### Window managers
 
 [![WM](https://readme-icons.com/api/icons?i=bspwm%2Chyprland%2Cniri%2Cdwm%2Csway%2Ci3)](https://readme-icons.com)
+
+---
+
+## Cyber range
+
+<div align="center">
+
+[![Hack The Box](https://www.hackthebox.com/badge/image/019f14cf-db2a-72cd-bec4-d9e00969e728)](https://profile.hackthebox.com/profile/019f14cf-db2a-72cd-bec4-d9e00969e728)
+
+![pwn.college](https://img.shields.io/badge/pwn.college-blue_belt-458588?style=for-the-badge)
+[![Root-Me](https://img.shields.io/badge/Root--Me-WernUx-1a1a1a?style=for-the-badge)](https://www.root-me.org/WernUx)
+![PortSwigger](https://img.shields.io/badge/PortSwigger-Web_Security_Academy-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white)
+![LetsDefend](https://img.shields.io/badge/LetsDefend-SOC_Analyst-1D4ED8?style=for-the-badge)
+![TryHackMe](https://img.shields.io/badge/TryHackMe-WernUx-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)
+![picoCTF](https://img.shields.io/badge/picoCTF-WernUx-2E7D32?style=for-the-badge)
+![CTFlearn](https://img.shields.io/badge/CTFlearn-WernUx-FF6F00?style=for-the-badge)
+[![crackmes.one](https://img.shields.io/badge/crackmes.one-WernUx-6A1B9A?style=for-the-badge)](https://crackmes.one/user/WernUx)
+![W3Schools](https://img.shields.io/badge/W3Schools-WernUx-04AA6D?style=for-the-badge)
+
+</div>
 
 ---
 
