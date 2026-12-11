@@ -2,23 +2,31 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=B8BB26&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Gurg+%F0%9F%90%9A;Cybersecurity+student+%C2%B7+DevSecOps;CTF+player+%C2%B7+Rust+%C2%B7+Go+%C2%B7+Zig" alt="Typing SVG" />
 
-**DevSecOps**
+**Cybersecurity student · DevSecOps · CTF player**
 
 [![Profile views](https://komarev.com/ghpvc/?username=thegurg&color=b8bb26&style=flat&label=profile+views)](https://github.com/thegurg)
 
 </div>
 
-I'm a student in the field of cybersecurity. I study everything I can get my hands on: cloud, reverse engineering, cross-platform development, frontend. I play CTFs. The main thing is not to stop on the way to becoming the best version of myself.
+## About
+
+I'm a cybersecurity student focused on DevSecOps, reverse engineering and low-level systems. I build security tooling, kernels and desktop shells in Rust, Go, Zig and Nix, and I keep studying everything I can get my hands on: cloud, cross-platform development, frontend. I also play CTFs.
 
 <img width="1920" height="1080" alt="10 One Dark" src="https://github.com/user-attachments/assets/e38bbc1a-498d-4665-846b-b1b99e00b156" />
 
 ---
 
-## For stalkers
+<div align="center">
+
+## Connect
 
 [![Icons](https://readme-icons.com/api/icons?i=instagram%2Ctelegram%2Cgithub%2Ccodeberg)](https://github.com/thegurg)
 
+</div>
+
 ---
+
+<div align="center">
 
 ## Skills
 
@@ -51,11 +59,13 @@ I'm a student in the field of cybersecurity. I study everything I can get my han
 
 [![WM](https://readme-icons.com/api/icons?i=bspwm%2Chyprland%2Cniri%2Cdwm%2Csway%2Ci3)](https://readme-icons.com)
 
+</div>
+
 ---
 
-## Cyber range
-
 <div align="center">
+
+## Cyber range
 
 [![Hack The Box](https://www.hackthebox.com/badge/image/019f14cf-db2a-72cd-bec4-d9e00969e728)](https://profile.hackthebox.com/profile/019f14cf-db2a-72cd-bec4-d9e00969e728)
 
@@ -73,9 +83,9 @@ I'm a student in the field of cybersecurity. I study everything I can get my han
 
 ---
 
-## Stats
-
 <div align="center">
+
+## Stats
 
 | ![Stats](https://github-readme-stats-fast.vercel.app/api?username=thegurg&theme=gruvbox&hide_border=true&show_icons=true&rank_icon=github&include_all_commits=true) | ![Streak](https://streak-stats.demolab.com?user=thegurg&theme=gruvbox&hide_border=true) |
 | :---: | :---: |
@@ -85,9 +95,9 @@ I'm a student in the field of cybersecurity. I study everything I can get my han
 
 ---
 
-## Featured
-
 <div align="center">
+
+## Featured
 
 | [![imi-core](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=imi-core&theme=gruvbox&hide_border=true)](https://github.com/thegurg/imi-core) | [![zig-linux-kernel](https://github-readme-stats-fast.vercel.app/api/pin/?username=thegurg&repo=zig-linux-kernel&theme=gruvbox&hide_border=true)](https://github.com/thegurg/zig-linux-kernel) |
 | :---: | :---: |
